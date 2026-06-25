@@ -1,0 +1,19 @@
+{
+  "source_file": "Texto colado(231).txt",
+  "removed_scripts": [
+    "legacy auth compatibility layer (script index 10)"
+  ],
+  "generated_scripts": [
+    "core/bootstrap-theme.js",
+    "core/app.core.js",
+    "features/classes-panel.js",
+    "features/availability.js",
+    "features/availability-rules.js",
+    "features/teacher-routing.js",
+    "ui/month-popover.js",
+    "features/student-dashboard.js",
+    "features/teacher-matching.js",
+    "core/auth.js"
+  ],
+  "css_chars": 65333
+}
